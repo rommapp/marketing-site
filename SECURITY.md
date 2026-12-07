@@ -1,12 +1,12 @@
-## Reporting Security Issues
+# Reporting Security Issues
 
-Thanks for helping make RomM safer for everyone.
+Thanks for helping make the RomM ecosystem safer for everyone.
 
-If you believe you have found a security vulnerability in RomM, please report it to us through coordinated disclosure.
+If you believe you have found a security vulnerability, please report it to us through coordinated disclosure.
 
 **Do not report security vulnerabilities through public GitHub issues, discussions, pull requests, or on our public Discord server.**
 
-Instead, use the [vulnerability report form](https://github.com/rommapp/romm/security/advisories/new) on GitHub.
+Instead, use the [vulnerability report form](https://github.com/rommapp/marketing-site/security/advisories/new) on GitHub.
 
 Please include as much of the information listed below as you can to help us better understand and resolve the issue:
 
