@@ -39,6 +39,16 @@ Preview the production build locally:
 npm run build
 ```
 
+## Claude Code skills
+
+Shared skills for code review, writing and UI design come from the `rommapp-skills` marketplace ([rommapp/agent-skills](https://github.com/rommapp/agent-skills)). `.claude/settings.json` registers it once you trust the folder, but trusting it installs nothing, so install the plugins once per checkout:
+
+```sh
+for p in review writing design; do claude plugin install "$p@rommapp-skills" --scope project; done
+```
+
+They're namespaced, such as `/review:security-audit` and `/writing:plain-prose`.
+
 ## Pull Request Guidelines
 
 - Make sure your code follows the project's coding standards.
