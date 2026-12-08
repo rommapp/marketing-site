@@ -6,7 +6,7 @@ Thank you for considering contributing to RomM's marketing site! This document o
 
 ## Code of Conduct
 
-Please note that this project adheres to the Contributor Covenant [code of conduct](CODE_OF_CONDUCT.md). By participating in this project, you are expected to uphold this code.
+Please note that this project adheres to the Contributor Covenant [code of conduct](https://github.com/rommapp/.github/blob/main/CODE_OF_CONDUCT.md). By participating in this project, you are expected to uphold this code.
 
 ## Setup
 
@@ -38,6 +38,16 @@ Preview the production build locally:
 # npm
 npm run build
 ```
+
+## Claude Code skills
+
+Shared skills for code review, writing and UI design come from the `rommapp-skills` marketplace ([rommapp/agent-skills](https://github.com/rommapp/agent-skills)). `.claude/settings.json` registers it once you trust the folder, but trusting it installs nothing, so install the plugins once per checkout:
+
+```sh
+for p in review writing design; do claude plugin install "$p@rommapp-skills" --scope project; done
+```
+
+They're namespaced, such as `/review:security-audit` and `/writing:plain-prose`.
 
 ## Pull Request Guidelines
 
