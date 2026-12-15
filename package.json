@@ -36,5 +36,9 @@
   },
   "overrides": {
     "sharp": "$sharp"
+  },
+  "allowScripts": {
+    "esbuild": false,
+    "fsevents": false
   }
 }
